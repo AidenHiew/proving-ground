@@ -1,0 +1,11 @@
+# Local eval evidence and optimizer artifacts — NOT published.
+# Contains private project internals (audit reports) and secret-shaped
+# test fixtures that would trip secret scanners. Kept local as build proof.
+.eval/
+
+# Local project-root marker used by the description-optimizer.
+.claude/
+
+.DS_Store
+node_modules/
+*.log

@@ -1,0 +1,20 @@
+{
+  "name": "proving-ground",
+  "owner": {
+    "name": "Aiden Hiew"
+  },
+  "metadata": {
+    "description": "Verification-first skills for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "proving-ground",
+      "source": "./",
+      "description": "Three verification-first skills — ground-truth audit, preflight gate, and adversarial domain review.",
+      "version": "0.1.0",
+      "category": "workflow",
+      "keywords": ["audit", "preflight", "code-review", "verification", "release-readiness"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "proving-ground",
+  "description": "Three verification-first skills — ground-truth audit, preflight gate, and adversarial domain review. Prove the state before you ship.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Aiden Hiew"
+  },
+  "homepage": "https://github.com/AidenHiew/proving-ground",
+  "license": "MIT",
+  "keywords": [
+    "audit",
+    "preflight",
+    "code-review",
+    "verification",
+    "release-readiness",
+    "go-no-go",
+    "secrets",
+    "tax",
+    "skills"
+  ]
+}
